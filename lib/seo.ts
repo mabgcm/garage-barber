@@ -25,6 +25,10 @@ export const FAQS: Array<[string, string]> = [
     "Garage Barber is at 144 Dean Ave in Barrie, Ontario — a men-only barbershop run out of a home garage by Omer, a barber with 6 years of experience.",
   ],
   [
+    "How do I book an appointment at Garage Barber?",
+    "Message Omer on WhatsApp at +1 (705) 623-8894 to book — for a cut at the garage or a house call at your home.",
+  ],
+  [
     "How much does a haircut cost at Garage Barber?",
     "A haircut, skin fade or buzz cut costs $30. A beard trim or hot towel shave is $29, the hair + beard package is $40, and a kids cut for boys is $25.",
   ],
@@ -100,6 +104,7 @@ export function barberShopSchema() {
     description:
       "Men-only barbershop in a home garage in Barrie, Ontario, run by barber Omer (6 years of experience). Haircuts, skin fades, beard trims and hot towel shaves, plus house calls across Barrie & area.",
     priceRange: "$25–$40",
+    telephone: site.phone,
     currenciesAccepted: "CAD",
     paymentAccepted: "Cash, Credit Card, Debit Card",
     address: {

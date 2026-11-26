@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Barlow, Bebas_Neue } from "next/font/google";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 import JsonLd from "@/components/JsonLd";
 import { barberShopSchema, faqSchema, pageMetadata, websiteSchema } from "@/lib/seo";
 import "./globals.css";
@@ -35,6 +36,7 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <WhatsAppFloat />
       </body>
     </html>
   );

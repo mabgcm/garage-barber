@@ -38,6 +38,11 @@ export default function Footer() {
             {site.hoursLabel}
             <br />
             {site.paymentsLabel}
+            <br />
+            WhatsApp:{" "}
+            <a href={site.whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-hazard hover:text-bone">
+              {site.phoneLabel}
+            </a>
           </address>
           <a
             href={site.mapsUrl}

@@ -10,5 +10,4 @@ there only. SEO/GEO: full BarberShop JSON-LD + FAQ schema in
 `public/llms.txt` carries the plain-text facts for answer engines.
 
 ## Still to add
-- Omer's phone/WhatsApp (`site.phone` in `lib/site.ts`)
 - Real shop photos (swap URLs in `lib/images.ts`)

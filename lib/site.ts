@@ -34,9 +34,15 @@ export const site = {
   payments: ["Cash", "Card"],
   paymentsLabel: "Cash & card accepted",
 
-  /** TODO: Omer's phone/WhatsApp — not yet supplied. Booking CTAs light
-   *  up automatically once this is filled in. */
-  phone: "",
+  /** Omer's mobile — also his WhatsApp. Source: Matt's contacts
+   *  ("Omer", 705 = Barrie/Simcoe), added 2026-11-26 on Matt's order. */
+  phone: "+17056238894",
+  phoneLabel: "+1 (705) 623-8894",
+  whatsappUrl:
+    "https://wa.me/17056238894?text=" +
+    encodeURIComponent(
+      "Hi Omer, I'd like to book an appointment at Garage Barber.",
+    ),
 
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=144+Dean+Ave+Barrie+ON",

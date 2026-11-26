@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import { WhatsAppIcon } from "@/components/WhatsAppFloat";
 import { site } from "@/lib/site";
 
 const NAV = [
@@ -32,8 +33,14 @@ export default function Header() {
           <span className="tag hidden text-bone md:inline-block">
             {site.hoursLabel}
           </span>
-          <a href="#visit" className="btn-hazard !px-5 !py-2.5 !text-[13px]">
-            Visit Us
+          <a
+            href={site.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-hazard flex items-center gap-2 !px-5 !py-2.5 !text-[13px]"
+          >
+            <WhatsAppIcon size={16} />
+            Book Now
           </a>
         </div>
       </div>

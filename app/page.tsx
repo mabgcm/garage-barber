@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { WhatsAppIcon } from "@/components/WhatsAppFloat";
 import { gallery, IMG } from "@/lib/images";
 import { FAQS } from "@/lib/seo";
 import { fullAddress, services, site } from "@/lib/site";
@@ -52,13 +53,25 @@ export default function HomePage() {
             &amp; area.
           </p>
           <div className="mt-9 flex flex-wrap gap-4">
-            <a href="#services" className="btn-hazard">
+            <a
+              href={site.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-hazard flex items-center gap-2.5"
+            >
+              <WhatsAppIcon size={19} />
+              Book on WhatsApp
+            </a>
+            <a href="#services" className="btn-ghost">
               Services &amp; Prices
             </a>
-            <a href="#house-calls" className="btn-ghost">
-              Book a House Call
-            </a>
           </div>
+          <p className="mt-4 text-sm font-semibold tracking-[0.14em] text-bone/80 uppercase">
+            Call or WhatsApp:{" "}
+            <a href={`tel:${site.phone}`} className="text-hazard underline underline-offset-4">
+              {site.phoneLabel}
+            </a>
+          </p>
           <p className="mt-8 text-sm font-semibold tracking-[0.18em] text-smoke uppercase">
             {fullAddress} · {site.hoursLabel}
           </p>
@@ -157,6 +170,15 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+            <a
+              href={site.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-hazard mt-8 flex w-fit items-center gap-2.5"
+            >
+              <WhatsAppIcon size={19} />
+              Book a House Call
+            </a>
           </div>
         </div>
       </section>
@@ -254,6 +276,17 @@ export default function HomePage() {
             >
               Get Directions
             </a>
+            <p className="mt-5 leading-relaxed text-smoke">
+              Book ahead on WhatsApp:{" "}
+              <a
+                href={site.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-hazard underline underline-offset-4"
+              >
+                {site.phoneLabel}
+              </a>
+            </p>
           </div>
           <div className="panel p-7">
             <h3 className="display text-2xl text-bone">Hours</h3>
