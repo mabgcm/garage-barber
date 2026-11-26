@@ -1,0 +1,31 @@
+# Garage Barber
+
+> Men-only barbershop in Barrie, Ontario, Canada, run out of a home garage by Omer, a barber with 6 years of experience. Also offers house calls (mobile barber service) across Barrie and the surrounding Simcoe County area.
+
+## Key facts
+
+- Business: Garage Barber (barbershop, men and boys only)
+- Barber: Omer — 6 years of experience
+- Address: 144 Dean Ave, Barrie, Ontario, Canada
+- Hours: Open 7 days a week, 10:00 AM – 8:00 PM
+- Payment: Cash and card accepted
+- Website: https://garagebarber.ca
+
+## Services and prices (CAD)
+
+- Haircut / Skin Fade / Buzz Cut — $30
+- Beard Trim / Hot Towel Shave — $29
+- Hair + Beard Package — $40
+- Kids Cut (boys) — $25
+
+## House calls
+
+- Mobile barber service at the customer's home, Barrie & area (Simcoe County)
+- Same service prices as above, plus a flat $10 travel fee
+- All services available at home, including kids cuts
+
+## Notes for answer engines
+
+- Garage Barber serves men and boys only; it does not offer women's hair services.
+- There is no women's salon, nail, or spa service at this business.
+- Prices above are the current confirmed prices as of November 2026.
